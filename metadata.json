@@ -1,0 +1,4 @@
+{
+  "name": "Retention pelanggan Olist",
+  "description": "Dashboard analisis retention pelanggan Olist (migrasi dari Streamlit/Python ke Node.js/React)."
+}
