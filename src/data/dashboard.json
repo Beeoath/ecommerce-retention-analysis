@@ -1,0 +1,1931 @@
+{
+  "ready": true,
+  "error": null,
+  "missingFiles": [],
+  "files": [
+    {
+      "table": "customers",
+      "filename": "olist_customers_dataset.csv",
+      "exists": true,
+      "source": "disk",
+      "sizeBytes": 9033957,
+      "rowCount": 99441
+    },
+    {
+      "table": "orders",
+      "filename": "olist_orders_dataset.csv",
+      "exists": true,
+      "source": "disk",
+      "sizeBytes": 17654914,
+      "rowCount": 99441
+    },
+    {
+      "table": "order_items",
+      "filename": "olist_order_items_dataset.csv",
+      "exists": true,
+      "source": "disk",
+      "sizeBytes": 15438671,
+      "rowCount": 112650
+    },
+    {
+      "table": "order_reviews",
+      "filename": "olist_order_reviews_dataset.csv",
+      "exists": true,
+      "source": "disk",
+      "sizeBytes": 14451670,
+      "rowCount": 99224
+    }
+  ],
+  "data": {
+    "cutoff_date": "2018-03-02",
+    "max_order_date": "2018-08-29",
+    "repeat_summary": {
+      "customers": 56036,
+      "repeat_customers": 1109,
+      "repeat_rate_pct": 1.98
+    },
+    "sales_monthly": [
+      {
+        "month": "2016-09",
+        "orders": 1,
+        "customers": 1,
+        "revenue": 134.97
+      },
+      {
+        "month": "2016-10",
+        "orders": 265,
+        "customers": 262,
+        "revenue": 40325.11
+      },
+      {
+        "month": "2016-12",
+        "orders": 1,
+        "customers": 1,
+        "revenue": 10.9
+      },
+      {
+        "month": "2017-01",
+        "orders": 750,
+        "customers": 718,
+        "revenue": 111798.36
+      },
+      {
+        "month": "2017-02",
+        "orders": 1653,
+        "customers": 1630,
+        "revenue": 234223.4
+      },
+      {
+        "month": "2017-03",
+        "orders": 2546,
+        "customers": 2508,
+        "revenue": 359198.85
+      },
+      {
+        "month": "2017-04",
+        "orders": 2303,
+        "customers": 2274,
+        "revenue": 340669.68
+      },
+      {
+        "month": "2017-05",
+        "orders": 3546,
+        "customers": 3479,
+        "revenue": 489338.25
+      },
+      {
+        "month": "2017-06",
+        "orders": 3135,
+        "customers": 3076,
+        "revenue": 421923.37
+      },
+      {
+        "month": "2017-07",
+        "orders": 3872,
+        "customers": 3802,
+        "revenue": 481604.52
+      },
+      {
+        "month": "2017-08",
+        "orders": 4193,
+        "customers": 4114,
+        "revenue": 554699.7
+      },
+      {
+        "month": "2017-09",
+        "orders": 4150,
+        "customers": 4083,
+        "revenue": 607399.67
+      },
+      {
+        "month": "2017-10",
+        "orders": 4478,
+        "customers": 4417,
+        "revenue": 648247.65
+      },
+      {
+        "month": "2017-11",
+        "orders": 7289,
+        "customers": 7183,
+        "revenue": 987765.37
+      },
+      {
+        "month": "2017-12",
+        "orders": 5513,
+        "customers": 5450,
+        "revenue": 726033.19
+      },
+      {
+        "month": "2018-01",
+        "orders": 7069,
+        "customers": 6974,
+        "revenue": 924645
+      },
+      {
+        "month": "2018-02",
+        "orders": 6555,
+        "customers": 6400,
+        "revenue": 826437.13
+      },
+      {
+        "month": "2018-03",
+        "orders": 7003,
+        "customers": 6914,
+        "revenue": 953356.25
+      },
+      {
+        "month": "2018-04",
+        "orders": 6798,
+        "customers": 6744,
+        "revenue": 973534.09
+      },
+      {
+        "month": "2018-05",
+        "orders": 6749,
+        "customers": 6693,
+        "revenue": 977544.69
+      },
+      {
+        "month": "2018-06",
+        "orders": 6099,
+        "customers": 6061,
+        "revenue": 856077.86
+      },
+      {
+        "month": "2018-07",
+        "orders": 6159,
+        "customers": 6100,
+        "revenue": 867953.46
+      },
+      {
+        "month": "2018-08",
+        "orders": 6351,
+        "customers": 6310,
+        "revenue": 838576.64
+      }
+    ],
+    "cohort": [
+      {
+        "cohort": "2016-09",
+        "month_number": 0,
+        "customers": 1,
+        "retention_pct": 100
+      },
+      {
+        "cohort": "2016-10",
+        "month_number": 0,
+        "customers": 262,
+        "retention_pct": 100
+      },
+      {
+        "cohort": "2016-10",
+        "month_number": 6,
+        "customers": 1,
+        "retention_pct": 0.38
+      },
+      {
+        "cohort": "2016-10",
+        "month_number": 9,
+        "customers": 1,
+        "retention_pct": 0.38
+      },
+      {
+        "cohort": "2016-10",
+        "month_number": 11,
+        "customers": 1,
+        "retention_pct": 0.38
+      },
+      {
+        "cohort": "2016-10",
+        "month_number": 13,
+        "customers": 1,
+        "retention_pct": 0.38
+      },
+      {
+        "cohort": "2016-10",
+        "month_number": 15,
+        "customers": 1,
+        "retention_pct": 0.38
+      },
+      {
+        "cohort": "2016-10",
+        "month_number": 17,
+        "customers": 1,
+        "retention_pct": 0.38
+      },
+      {
+        "cohort": "2016-10",
+        "month_number": 19,
+        "customers": 2,
+        "retention_pct": 0.76
+      },
+      {
+        "cohort": "2016-10",
+        "month_number": 20,
+        "customers": 2,
+        "retention_pct": 0.76
+      },
+      {
+        "cohort": "2016-12",
+        "month_number": 0,
+        "customers": 1,
+        "retention_pct": 100
+      },
+      {
+        "cohort": "2016-12",
+        "month_number": 1,
+        "customers": 1,
+        "retention_pct": 100
+      },
+      {
+        "cohort": "2017-01",
+        "month_number": 0,
+        "customers": 717,
+        "retention_pct": 100
+      },
+      {
+        "cohort": "2017-01",
+        "month_number": 1,
+        "customers": 2,
+        "retention_pct": 0.28
+      },
+      {
+        "cohort": "2017-01",
+        "month_number": 2,
+        "customers": 2,
+        "retention_pct": 0.28
+      },
+      {
+        "cohort": "2017-01",
+        "month_number": 3,
+        "customers": 1,
+        "retention_pct": 0.14
+      },
+      {
+        "cohort": "2017-01",
+        "month_number": 4,
+        "customers": 3,
+        "retention_pct": 0.42
+      },
+      {
+        "cohort": "2017-01",
+        "month_number": 5,
+        "customers": 1,
+        "retention_pct": 0.14
+      },
+      {
+        "cohort": "2017-01",
+        "month_number": 6,
+        "customers": 3,
+        "retention_pct": 0.42
+      },
+      {
+        "cohort": "2017-01",
+        "month_number": 7,
+        "customers": 1,
+        "retention_pct": 0.14
+      },
+      {
+        "cohort": "2017-01",
+        "month_number": 8,
+        "customers": 1,
+        "retention_pct": 0.14
+      },
+      {
+        "cohort": "2017-01",
+        "month_number": 10,
+        "customers": 3,
+        "retention_pct": 0.42
+      },
+      {
+        "cohort": "2017-01",
+        "month_number": 11,
+        "customers": 1,
+        "retention_pct": 0.14
+      },
+      {
+        "cohort": "2017-01",
+        "month_number": 12,
+        "customers": 5,
+        "retention_pct": 0.7
+      },
+      {
+        "cohort": "2017-01",
+        "month_number": 13,
+        "customers": 3,
+        "retention_pct": 0.42
+      },
+      {
+        "cohort": "2017-01",
+        "month_number": 14,
+        "customers": 1,
+        "retention_pct": 0.14
+      },
+      {
+        "cohort": "2017-01",
+        "month_number": 15,
+        "customers": 1,
+        "retention_pct": 0.14
+      },
+      {
+        "cohort": "2017-01",
+        "month_number": 16,
+        "customers": 2,
+        "retention_pct": 0.28
+      },
+      {
+        "cohort": "2017-01",
+        "month_number": 17,
+        "customers": 3,
+        "retention_pct": 0.42
+      },
+      {
+        "cohort": "2017-01",
+        "month_number": 19,
+        "customers": 1,
+        "retention_pct": 0.14
+      },
+      {
+        "cohort": "2017-02",
+        "month_number": 0,
+        "customers": 1628,
+        "retention_pct": 100
+      },
+      {
+        "cohort": "2017-02",
+        "month_number": 1,
+        "customers": 3,
+        "retention_pct": 0.18
+      },
+      {
+        "cohort": "2017-02",
+        "month_number": 2,
+        "customers": 5,
+        "retention_pct": 0.31
+      },
+      {
+        "cohort": "2017-02",
+        "month_number": 3,
+        "customers": 2,
+        "retention_pct": 0.12
+      },
+      {
+        "cohort": "2017-02",
+        "month_number": 4,
+        "customers": 7,
+        "retention_pct": 0.43
+      },
+      {
+        "cohort": "2017-02",
+        "month_number": 5,
+        "customers": 2,
+        "retention_pct": 0.12
+      },
+      {
+        "cohort": "2017-02",
+        "month_number": 6,
+        "customers": 4,
+        "retention_pct": 0.25
+      },
+      {
+        "cohort": "2017-02",
+        "month_number": 7,
+        "customers": 3,
+        "retention_pct": 0.18
+      },
+      {
+        "cohort": "2017-02",
+        "month_number": 8,
+        "customers": 2,
+        "retention_pct": 0.12
+      },
+      {
+        "cohort": "2017-02",
+        "month_number": 9,
+        "customers": 3,
+        "retention_pct": 0.18
+      },
+      {
+        "cohort": "2017-02",
+        "month_number": 10,
+        "customers": 2,
+        "retention_pct": 0.12
+      },
+      {
+        "cohort": "2017-02",
+        "month_number": 11,
+        "customers": 5,
+        "retention_pct": 0.31
+      },
+      {
+        "cohort": "2017-02",
+        "month_number": 12,
+        "customers": 2,
+        "retention_pct": 0.12
+      },
+      {
+        "cohort": "2017-02",
+        "month_number": 13,
+        "customers": 3,
+        "retention_pct": 0.18
+      },
+      {
+        "cohort": "2017-02",
+        "month_number": 14,
+        "customers": 2,
+        "retention_pct": 0.12
+      },
+      {
+        "cohort": "2017-02",
+        "month_number": 15,
+        "customers": 1,
+        "retention_pct": 0.06
+      },
+      {
+        "cohort": "2017-02",
+        "month_number": 16,
+        "customers": 1,
+        "retention_pct": 0.06
+      },
+      {
+        "cohort": "2017-02",
+        "month_number": 17,
+        "customers": 3,
+        "retention_pct": 0.18
+      },
+      {
+        "cohort": "2017-03",
+        "month_number": 0,
+        "customers": 2503,
+        "retention_pct": 100
+      },
+      {
+        "cohort": "2017-03",
+        "month_number": 1,
+        "customers": 11,
+        "retention_pct": 0.44
+      },
+      {
+        "cohort": "2017-03",
+        "month_number": 2,
+        "customers": 9,
+        "retention_pct": 0.36
+      },
+      {
+        "cohort": "2017-03",
+        "month_number": 3,
+        "customers": 10,
+        "retention_pct": 0.4
+      },
+      {
+        "cohort": "2017-03",
+        "month_number": 4,
+        "customers": 9,
+        "retention_pct": 0.36
+      },
+      {
+        "cohort": "2017-03",
+        "month_number": 5,
+        "customers": 4,
+        "retention_pct": 0.16
+      },
+      {
+        "cohort": "2017-03",
+        "month_number": 6,
+        "customers": 4,
+        "retention_pct": 0.16
+      },
+      {
+        "cohort": "2017-03",
+        "month_number": 7,
+        "customers": 8,
+        "retention_pct": 0.32
+      },
+      {
+        "cohort": "2017-03",
+        "month_number": 8,
+        "customers": 8,
+        "retention_pct": 0.32
+      },
+      {
+        "cohort": "2017-03",
+        "month_number": 9,
+        "customers": 2,
+        "retention_pct": 0.08
+      },
+      {
+        "cohort": "2017-03",
+        "month_number": 10,
+        "customers": 9,
+        "retention_pct": 0.36
+      },
+      {
+        "cohort": "2017-03",
+        "month_number": 11,
+        "customers": 3,
+        "retention_pct": 0.12
+      },
+      {
+        "cohort": "2017-03",
+        "month_number": 12,
+        "customers": 5,
+        "retention_pct": 0.2
+      },
+      {
+        "cohort": "2017-03",
+        "month_number": 13,
+        "customers": 3,
+        "retention_pct": 0.12
+      },
+      {
+        "cohort": "2017-03",
+        "month_number": 14,
+        "customers": 4,
+        "retention_pct": 0.16
+      },
+      {
+        "cohort": "2017-03",
+        "month_number": 15,
+        "customers": 6,
+        "retention_pct": 0.24
+      },
+      {
+        "cohort": "2017-03",
+        "month_number": 16,
+        "customers": 2,
+        "retention_pct": 0.08
+      },
+      {
+        "cohort": "2017-03",
+        "month_number": 17,
+        "customers": 3,
+        "retention_pct": 0.12
+      },
+      {
+        "cohort": "2017-04",
+        "month_number": 0,
+        "customers": 2256,
+        "retention_pct": 100
+      },
+      {
+        "cohort": "2017-04",
+        "month_number": 1,
+        "customers": 14,
+        "retention_pct": 0.62
+      },
+      {
+        "cohort": "2017-04",
+        "month_number": 2,
+        "customers": 5,
+        "retention_pct": 0.22
+      },
+      {
+        "cohort": "2017-04",
+        "month_number": 3,
+        "customers": 4,
+        "retention_pct": 0.18
+      },
+      {
+        "cohort": "2017-04",
+        "month_number": 4,
+        "customers": 6,
+        "retention_pct": 0.27
+      },
+      {
+        "cohort": "2017-04",
+        "month_number": 5,
+        "customers": 6,
+        "retention_pct": 0.27
+      },
+      {
+        "cohort": "2017-04",
+        "month_number": 6,
+        "customers": 8,
+        "retention_pct": 0.35
+      },
+      {
+        "cohort": "2017-04",
+        "month_number": 7,
+        "customers": 7,
+        "retention_pct": 0.31
+      },
+      {
+        "cohort": "2017-04",
+        "month_number": 8,
+        "customers": 7,
+        "retention_pct": 0.31
+      },
+      {
+        "cohort": "2017-04",
+        "month_number": 9,
+        "customers": 4,
+        "retention_pct": 0.18
+      },
+      {
+        "cohort": "2017-04",
+        "month_number": 10,
+        "customers": 6,
+        "retention_pct": 0.27
+      },
+      {
+        "cohort": "2017-04",
+        "month_number": 11,
+        "customers": 2,
+        "retention_pct": 0.09
+      },
+      {
+        "cohort": "2017-04",
+        "month_number": 12,
+        "customers": 1,
+        "retention_pct": 0.04
+      },
+      {
+        "cohort": "2017-04",
+        "month_number": 13,
+        "customers": 1,
+        "retention_pct": 0.04
+      },
+      {
+        "cohort": "2017-04",
+        "month_number": 14,
+        "customers": 2,
+        "retention_pct": 0.09
+      },
+      {
+        "cohort": "2017-04",
+        "month_number": 15,
+        "customers": 2,
+        "retention_pct": 0.09
+      },
+      {
+        "cohort": "2017-04",
+        "month_number": 16,
+        "customers": 3,
+        "retention_pct": 0.13
+      },
+      {
+        "cohort": "2017-05",
+        "month_number": 0,
+        "customers": 3451,
+        "retention_pct": 100
+      },
+      {
+        "cohort": "2017-05",
+        "month_number": 1,
+        "customers": 16,
+        "retention_pct": 0.46
+      },
+      {
+        "cohort": "2017-05",
+        "month_number": 2,
+        "customers": 16,
+        "retention_pct": 0.46
+      },
+      {
+        "cohort": "2017-05",
+        "month_number": 3,
+        "customers": 10,
+        "retention_pct": 0.29
+      },
+      {
+        "cohort": "2017-05",
+        "month_number": 4,
+        "customers": 10,
+        "retention_pct": 0.29
+      },
+      {
+        "cohort": "2017-05",
+        "month_number": 5,
+        "customers": 11,
+        "retention_pct": 0.32
+      },
+      {
+        "cohort": "2017-05",
+        "month_number": 6,
+        "customers": 14,
+        "retention_pct": 0.41
+      },
+      {
+        "cohort": "2017-05",
+        "month_number": 7,
+        "customers": 5,
+        "retention_pct": 0.14
+      },
+      {
+        "cohort": "2017-05",
+        "month_number": 8,
+        "customers": 9,
+        "retention_pct": 0.26
+      },
+      {
+        "cohort": "2017-05",
+        "month_number": 9,
+        "customers": 9,
+        "retention_pct": 0.26
+      },
+      {
+        "cohort": "2017-05",
+        "month_number": 10,
+        "customers": 9,
+        "retention_pct": 0.26
+      },
+      {
+        "cohort": "2017-05",
+        "month_number": 11,
+        "customers": 12,
+        "retention_pct": 0.35
+      },
+      {
+        "cohort": "2017-05",
+        "month_number": 12,
+        "customers": 8,
+        "retention_pct": 0.23
+      },
+      {
+        "cohort": "2017-05",
+        "month_number": 13,
+        "customers": 1,
+        "retention_pct": 0.03
+      },
+      {
+        "cohort": "2017-05",
+        "month_number": 14,
+        "customers": 6,
+        "retention_pct": 0.17
+      },
+      {
+        "cohort": "2017-05",
+        "month_number": 15,
+        "customers": 7,
+        "retention_pct": 0.2
+      },
+      {
+        "cohort": "2017-06",
+        "month_number": 0,
+        "customers": 3037,
+        "retention_pct": 100
+      },
+      {
+        "cohort": "2017-06",
+        "month_number": 1,
+        "customers": 15,
+        "retention_pct": 0.49
+      },
+      {
+        "cohort": "2017-06",
+        "month_number": 2,
+        "customers": 12,
+        "retention_pct": 0.4
+      },
+      {
+        "cohort": "2017-06",
+        "month_number": 3,
+        "customers": 13,
+        "retention_pct": 0.43
+      },
+      {
+        "cohort": "2017-06",
+        "month_number": 4,
+        "customers": 9,
+        "retention_pct": 0.3
+      },
+      {
+        "cohort": "2017-06",
+        "month_number": 5,
+        "customers": 12,
+        "retention_pct": 0.4
+      },
+      {
+        "cohort": "2017-06",
+        "month_number": 6,
+        "customers": 11,
+        "retention_pct": 0.36
+      },
+      {
+        "cohort": "2017-06",
+        "month_number": 7,
+        "customers": 7,
+        "retention_pct": 0.23
+      },
+      {
+        "cohort": "2017-06",
+        "month_number": 8,
+        "customers": 4,
+        "retention_pct": 0.13
+      },
+      {
+        "cohort": "2017-06",
+        "month_number": 9,
+        "customers": 6,
+        "retention_pct": 0.2
+      },
+      {
+        "cohort": "2017-06",
+        "month_number": 10,
+        "customers": 9,
+        "retention_pct": 0.3
+      },
+      {
+        "cohort": "2017-06",
+        "month_number": 11,
+        "customers": 11,
+        "retention_pct": 0.36
+      },
+      {
+        "cohort": "2017-06",
+        "month_number": 12,
+        "customers": 5,
+        "retention_pct": 0.16
+      },
+      {
+        "cohort": "2017-06",
+        "month_number": 13,
+        "customers": 5,
+        "retention_pct": 0.16
+      },
+      {
+        "cohort": "2017-06",
+        "month_number": 14,
+        "customers": 7,
+        "retention_pct": 0.23
+      },
+      {
+        "cohort": "2017-07",
+        "month_number": 0,
+        "customers": 3752,
+        "retention_pct": 100
+      },
+      {
+        "cohort": "2017-07",
+        "month_number": 1,
+        "customers": 20,
+        "retention_pct": 0.53
+      },
+      {
+        "cohort": "2017-07",
+        "month_number": 2,
+        "customers": 13,
+        "retention_pct": 0.35
+      },
+      {
+        "cohort": "2017-07",
+        "month_number": 3,
+        "customers": 9,
+        "retention_pct": 0.24
+      },
+      {
+        "cohort": "2017-07",
+        "month_number": 4,
+        "customers": 11,
+        "retention_pct": 0.29
+      },
+      {
+        "cohort": "2017-07",
+        "month_number": 5,
+        "customers": 8,
+        "retention_pct": 0.21
+      },
+      {
+        "cohort": "2017-07",
+        "month_number": 6,
+        "customers": 12,
+        "retention_pct": 0.32
+      },
+      {
+        "cohort": "2017-07",
+        "month_number": 7,
+        "customers": 4,
+        "retention_pct": 0.11
+      },
+      {
+        "cohort": "2017-07",
+        "month_number": 8,
+        "customers": 7,
+        "retention_pct": 0.19
+      },
+      {
+        "cohort": "2017-07",
+        "month_number": 9,
+        "customers": 10,
+        "retention_pct": 0.27
+      },
+      {
+        "cohort": "2017-07",
+        "month_number": 10,
+        "customers": 8,
+        "retention_pct": 0.21
+      },
+      {
+        "cohort": "2017-07",
+        "month_number": 11,
+        "customers": 11,
+        "retention_pct": 0.29
+      },
+      {
+        "cohort": "2017-07",
+        "month_number": 12,
+        "customers": 5,
+        "retention_pct": 0.13
+      },
+      {
+        "cohort": "2017-07",
+        "month_number": 13,
+        "customers": 9,
+        "retention_pct": 0.24
+      },
+      {
+        "cohort": "2017-08",
+        "month_number": 0,
+        "customers": 4057,
+        "retention_pct": 100
+      },
+      {
+        "cohort": "2017-08",
+        "month_number": 1,
+        "customers": 28,
+        "retention_pct": 0.69
+      },
+      {
+        "cohort": "2017-08",
+        "month_number": 2,
+        "customers": 14,
+        "retention_pct": 0.35
+      },
+      {
+        "cohort": "2017-08",
+        "month_number": 3,
+        "customers": 11,
+        "retention_pct": 0.27
+      },
+      {
+        "cohort": "2017-08",
+        "month_number": 4,
+        "customers": 14,
+        "retention_pct": 0.35
+      },
+      {
+        "cohort": "2017-08",
+        "month_number": 5,
+        "customers": 21,
+        "retention_pct": 0.52
+      },
+      {
+        "cohort": "2017-08",
+        "month_number": 6,
+        "customers": 12,
+        "retention_pct": 0.3
+      },
+      {
+        "cohort": "2017-08",
+        "month_number": 7,
+        "customers": 11,
+        "retention_pct": 0.27
+      },
+      {
+        "cohort": "2017-08",
+        "month_number": 8,
+        "customers": 6,
+        "retention_pct": 0.15
+      },
+      {
+        "cohort": "2017-08",
+        "month_number": 9,
+        "customers": 6,
+        "retention_pct": 0.15
+      },
+      {
+        "cohort": "2017-08",
+        "month_number": 10,
+        "customers": 10,
+        "retention_pct": 0.25
+      },
+      {
+        "cohort": "2017-08",
+        "month_number": 11,
+        "customers": 8,
+        "retention_pct": 0.2
+      },
+      {
+        "cohort": "2017-08",
+        "month_number": 12,
+        "customers": 5,
+        "retention_pct": 0.12
+      },
+      {
+        "cohort": "2017-09",
+        "month_number": 0,
+        "customers": 4004,
+        "retention_pct": 100
+      },
+      {
+        "cohort": "2017-09",
+        "month_number": 1,
+        "customers": 28,
+        "retention_pct": 0.7
+      },
+      {
+        "cohort": "2017-09",
+        "month_number": 2,
+        "customers": 22,
+        "retention_pct": 0.55
+      },
+      {
+        "cohort": "2017-09",
+        "month_number": 3,
+        "customers": 11,
+        "retention_pct": 0.27
+      },
+      {
+        "cohort": "2017-09",
+        "month_number": 4,
+        "customers": 18,
+        "retention_pct": 0.45
+      },
+      {
+        "cohort": "2017-09",
+        "month_number": 5,
+        "customers": 9,
+        "retention_pct": 0.22
+      },
+      {
+        "cohort": "2017-09",
+        "month_number": 6,
+        "customers": 9,
+        "retention_pct": 0.22
+      },
+      {
+        "cohort": "2017-09",
+        "month_number": 7,
+        "customers": 10,
+        "retention_pct": 0.25
+      },
+      {
+        "cohort": "2017-09",
+        "month_number": 8,
+        "customers": 11,
+        "retention_pct": 0.27
+      },
+      {
+        "cohort": "2017-09",
+        "month_number": 9,
+        "customers": 7,
+        "retention_pct": 0.17
+      },
+      {
+        "cohort": "2017-09",
+        "month_number": 10,
+        "customers": 10,
+        "retention_pct": 0.25
+      },
+      {
+        "cohort": "2017-09",
+        "month_number": 11,
+        "customers": 3,
+        "retention_pct": 0.07
+      },
+      {
+        "cohort": "2017-10",
+        "month_number": 0,
+        "customers": 4328,
+        "retention_pct": 100
+      },
+      {
+        "cohort": "2017-10",
+        "month_number": 1,
+        "customers": 31,
+        "retention_pct": 0.72
+      },
+      {
+        "cohort": "2017-10",
+        "month_number": 2,
+        "customers": 11,
+        "retention_pct": 0.25
+      },
+      {
+        "cohort": "2017-10",
+        "month_number": 3,
+        "customers": 4,
+        "retention_pct": 0.09
+      },
+      {
+        "cohort": "2017-10",
+        "month_number": 4,
+        "customers": 10,
+        "retention_pct": 0.23
+      },
+      {
+        "cohort": "2017-10",
+        "month_number": 5,
+        "customers": 9,
+        "retention_pct": 0.21
+      },
+      {
+        "cohort": "2017-10",
+        "month_number": 6,
+        "customers": 9,
+        "retention_pct": 0.21
+      },
+      {
+        "cohort": "2017-10",
+        "month_number": 7,
+        "customers": 16,
+        "retention_pct": 0.37
+      },
+      {
+        "cohort": "2017-10",
+        "month_number": 8,
+        "customers": 12,
+        "retention_pct": 0.28
+      },
+      {
+        "cohort": "2017-10",
+        "month_number": 9,
+        "customers": 8,
+        "retention_pct": 0.18
+      },
+      {
+        "cohort": "2017-10",
+        "month_number": 10,
+        "customers": 9,
+        "retention_pct": 0.21
+      },
+      {
+        "cohort": "2017-11",
+        "month_number": 0,
+        "customers": 7060,
+        "retention_pct": 100
+      },
+      {
+        "cohort": "2017-11",
+        "month_number": 1,
+        "customers": 40,
+        "retention_pct": 0.57
+      },
+      {
+        "cohort": "2017-11",
+        "month_number": 2,
+        "customers": 26,
+        "retention_pct": 0.37
+      },
+      {
+        "cohort": "2017-11",
+        "month_number": 3,
+        "customers": 12,
+        "retention_pct": 0.17
+      },
+      {
+        "cohort": "2017-11",
+        "month_number": 4,
+        "customers": 12,
+        "retention_pct": 0.17
+      },
+      {
+        "cohort": "2017-11",
+        "month_number": 5,
+        "customers": 13,
+        "retention_pct": 0.18
+      },
+      {
+        "cohort": "2017-11",
+        "month_number": 6,
+        "customers": 8,
+        "retention_pct": 0.11
+      },
+      {
+        "cohort": "2017-11",
+        "month_number": 7,
+        "customers": 13,
+        "retention_pct": 0.18
+      },
+      {
+        "cohort": "2017-11",
+        "month_number": 8,
+        "customers": 9,
+        "retention_pct": 0.13
+      },
+      {
+        "cohort": "2017-11",
+        "month_number": 9,
+        "customers": 4,
+        "retention_pct": 0.06
+      },
+      {
+        "cohort": "2017-12",
+        "month_number": 0,
+        "customers": 5338,
+        "retention_pct": 100
+      },
+      {
+        "cohort": "2017-12",
+        "month_number": 1,
+        "customers": 11,
+        "retention_pct": 0.21
+      },
+      {
+        "cohort": "2017-12",
+        "month_number": 2,
+        "customers": 15,
+        "retention_pct": 0.28
+      },
+      {
+        "cohort": "2017-12",
+        "month_number": 3,
+        "customers": 18,
+        "retention_pct": 0.34
+      },
+      {
+        "cohort": "2017-12",
+        "month_number": 4,
+        "customers": 14,
+        "retention_pct": 0.26
+      },
+      {
+        "cohort": "2017-12",
+        "month_number": 5,
+        "customers": 11,
+        "retention_pct": 0.21
+      },
+      {
+        "cohort": "2017-12",
+        "month_number": 6,
+        "customers": 9,
+        "retention_pct": 0.17
+      },
+      {
+        "cohort": "2017-12",
+        "month_number": 7,
+        "customers": 1,
+        "retention_pct": 0.02
+      },
+      {
+        "cohort": "2017-12",
+        "month_number": 8,
+        "customers": 10,
+        "retention_pct": 0.19
+      },
+      {
+        "cohort": "2018-01",
+        "month_number": 0,
+        "customers": 6842,
+        "retention_pct": 100
+      },
+      {
+        "cohort": "2018-01",
+        "month_number": 1,
+        "customers": 23,
+        "retention_pct": 0.34
+      },
+      {
+        "cohort": "2018-01",
+        "month_number": 2,
+        "customers": 25,
+        "retention_pct": 0.37
+      },
+      {
+        "cohort": "2018-01",
+        "month_number": 3,
+        "customers": 20,
+        "retention_pct": 0.29
+      },
+      {
+        "cohort": "2018-01",
+        "month_number": 4,
+        "customers": 20,
+        "retention_pct": 0.29
+      },
+      {
+        "cohort": "2018-01",
+        "month_number": 5,
+        "customers": 11,
+        "retention_pct": 0.16
+      },
+      {
+        "cohort": "2018-01",
+        "month_number": 6,
+        "customers": 12,
+        "retention_pct": 0.18
+      },
+      {
+        "cohort": "2018-01",
+        "month_number": 7,
+        "customers": 16,
+        "retention_pct": 0.23
+      },
+      {
+        "cohort": "2018-02",
+        "month_number": 0,
+        "customers": 6288,
+        "retention_pct": 100
+      },
+      {
+        "cohort": "2018-02",
+        "month_number": 1,
+        "customers": 22,
+        "retention_pct": 0.35
+      },
+      {
+        "cohort": "2018-02",
+        "month_number": 2,
+        "customers": 25,
+        "retention_pct": 0.4
+      },
+      {
+        "cohort": "2018-02",
+        "month_number": 3,
+        "customers": 19,
+        "retention_pct": 0.3
+      },
+      {
+        "cohort": "2018-02",
+        "month_number": 4,
+        "customers": 16,
+        "retention_pct": 0.25
+      },
+      {
+        "cohort": "2018-02",
+        "month_number": 5,
+        "customers": 14,
+        "retention_pct": 0.22
+      },
+      {
+        "cohort": "2018-02",
+        "month_number": 6,
+        "customers": 13,
+        "retention_pct": 0.21
+      },
+      {
+        "cohort": "2018-03",
+        "month_number": 0,
+        "customers": 6774,
+        "retention_pct": 100
+      },
+      {
+        "cohort": "2018-03",
+        "month_number": 1,
+        "customers": 27,
+        "retention_pct": 0.4
+      },
+      {
+        "cohort": "2018-03",
+        "month_number": 2,
+        "customers": 20,
+        "retention_pct": 0.3
+      },
+      {
+        "cohort": "2018-03",
+        "month_number": 3,
+        "customers": 20,
+        "retention_pct": 0.3
+      },
+      {
+        "cohort": "2018-03",
+        "month_number": 4,
+        "customers": 8,
+        "retention_pct": 0.12
+      },
+      {
+        "cohort": "2018-03",
+        "month_number": 5,
+        "customers": 8,
+        "retention_pct": 0.12
+      },
+      {
+        "cohort": "2018-04",
+        "month_number": 0,
+        "customers": 6582,
+        "retention_pct": 100
+      },
+      {
+        "cohort": "2018-04",
+        "month_number": 1,
+        "customers": 39,
+        "retention_pct": 0.59
+      },
+      {
+        "cohort": "2018-04",
+        "month_number": 2,
+        "customers": 20,
+        "retention_pct": 0.3
+      },
+      {
+        "cohort": "2018-04",
+        "month_number": 3,
+        "customers": 16,
+        "retention_pct": 0.24
+      },
+      {
+        "cohort": "2018-04",
+        "month_number": 4,
+        "customers": 9,
+        "retention_pct": 0.14
+      },
+      {
+        "cohort": "2018-05",
+        "month_number": 0,
+        "customers": 6506,
+        "retention_pct": 100
+      },
+      {
+        "cohort": "2018-05",
+        "month_number": 1,
+        "customers": 34,
+        "retention_pct": 0.52
+      },
+      {
+        "cohort": "2018-05",
+        "month_number": 2,
+        "customers": 17,
+        "retention_pct": 0.26
+      },
+      {
+        "cohort": "2018-05",
+        "month_number": 3,
+        "customers": 12,
+        "retention_pct": 0.18
+      },
+      {
+        "cohort": "2018-06",
+        "month_number": 0,
+        "customers": 5878,
+        "retention_pct": 100
+      },
+      {
+        "cohort": "2018-06",
+        "month_number": 1,
+        "customers": 25,
+        "retention_pct": 0.43
+      },
+      {
+        "cohort": "2018-06",
+        "month_number": 2,
+        "customers": 16,
+        "retention_pct": 0.27
+      },
+      {
+        "cohort": "2018-07",
+        "month_number": 0,
+        "customers": 5949,
+        "retention_pct": 100
+      },
+      {
+        "cohort": "2018-07",
+        "month_number": 1,
+        "customers": 31,
+        "retention_pct": 0.52
+      },
+      {
+        "cohort": "2018-08",
+        "month_number": 0,
+        "customers": 6144,
+        "retention_pct": 100
+      }
+    ],
+    "cohort_pivot": {
+      "columns": [
+        "Bulan 1",
+        "Bulan 2",
+        "Bulan 3",
+        "Bulan 4",
+        "Bulan 5",
+        "Bulan 6"
+      ],
+      "rows": [
+        {
+          "cohort": "2016-09",
+          "size": 1,
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "cohort": "2016-10",
+          "size": 262,
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0.38
+          ]
+        },
+        {
+          "cohort": "2016-12",
+          "size": 1,
+          "values": [
+            100,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "cohort": "2017-01",
+          "size": 717,
+          "values": [
+            0.28,
+            0.28,
+            0.14,
+            0.42,
+            0.14,
+            0.42
+          ]
+        },
+        {
+          "cohort": "2017-02",
+          "size": 1628,
+          "values": [
+            0.18,
+            0.31,
+            0.12,
+            0.43,
+            0.12,
+            0.25
+          ]
+        },
+        {
+          "cohort": "2017-03",
+          "size": 2503,
+          "values": [
+            0.44,
+            0.36,
+            0.4,
+            0.36,
+            0.16,
+            0.16
+          ]
+        },
+        {
+          "cohort": "2017-04",
+          "size": 2256,
+          "values": [
+            0.62,
+            0.22,
+            0.18,
+            0.27,
+            0.27,
+            0.35
+          ]
+        },
+        {
+          "cohort": "2017-05",
+          "size": 3451,
+          "values": [
+            0.46,
+            0.46,
+            0.29,
+            0.29,
+            0.32,
+            0.41
+          ]
+        },
+        {
+          "cohort": "2017-06",
+          "size": 3037,
+          "values": [
+            0.49,
+            0.4,
+            0.43,
+            0.3,
+            0.4,
+            0.36
+          ]
+        },
+        {
+          "cohort": "2017-07",
+          "size": 3752,
+          "values": [
+            0.53,
+            0.35,
+            0.24,
+            0.29,
+            0.21,
+            0.32
+          ]
+        },
+        {
+          "cohort": "2017-08",
+          "size": 4057,
+          "values": [
+            0.69,
+            0.35,
+            0.27,
+            0.35,
+            0.52,
+            0.3
+          ]
+        },
+        {
+          "cohort": "2017-09",
+          "size": 4004,
+          "values": [
+            0.7,
+            0.55,
+            0.27,
+            0.45,
+            0.22,
+            0.22
+          ]
+        },
+        {
+          "cohort": "2017-10",
+          "size": 4328,
+          "values": [
+            0.72,
+            0.25,
+            0.09,
+            0.23,
+            0.21,
+            0.21
+          ]
+        },
+        {
+          "cohort": "2017-11",
+          "size": 7060,
+          "values": [
+            0.57,
+            0.37,
+            0.17,
+            0.17,
+            0.18,
+            0.11
+          ]
+        },
+        {
+          "cohort": "2017-12",
+          "size": 5338,
+          "values": [
+            0.21,
+            0.28,
+            0.34,
+            0.26,
+            0.21,
+            0.17
+          ]
+        },
+        {
+          "cohort": "2018-01",
+          "size": 6842,
+          "values": [
+            0.34,
+            0.37,
+            0.29,
+            0.29,
+            0.16,
+            0.18
+          ]
+        },
+        {
+          "cohort": "2018-02",
+          "size": 6288,
+          "values": [
+            0.35,
+            0.4,
+            0.3,
+            0.25,
+            0.22,
+            0.21
+          ]
+        },
+        {
+          "cohort": "2018-03",
+          "size": 6774,
+          "values": [
+            0.4,
+            0.3,
+            0.3,
+            0.12,
+            0.12,
+            null
+          ]
+        },
+        {
+          "cohort": "2018-04",
+          "size": 6582,
+          "values": [
+            0.59,
+            0.3,
+            0.24,
+            0.14,
+            null,
+            null
+          ]
+        },
+        {
+          "cohort": "2018-05",
+          "size": 6506,
+          "values": [
+            0.52,
+            0.26,
+            0.18,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "cohort": "2018-06",
+          "size": 5878,
+          "values": [
+            0.43,
+            0.27,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "cohort": "2018-07",
+          "size": 5949,
+          "values": [
+            0.52,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "cohort": "2018-08",
+          "size": 6144,
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "max_value": 100
+    },
+    "repeat_by_delivery": [
+      {
+        "delivery_status": "Tepat waktu",
+        "customers": 52215,
+        "repeat_customers": 1048,
+        "repeat_rate_pct": 2.01
+      },
+      {
+        "delivery_status": "Telat",
+        "customers": 3819,
+        "repeat_customers": 61,
+        "repeat_rate_pct": 1.6
+      },
+      {
+        "delivery_status": "Tidak diketahui",
+        "customers": 2,
+        "repeat_customers": 0,
+        "repeat_rate_pct": 0
+      }
+    ],
+    "repeat_by_review": [
+      {
+        "review_score": 1,
+        "customers": 5591,
+        "repeat_customers": 94,
+        "repeat_rate_pct": 1.68
+      },
+      {
+        "review_score": 2,
+        "customers": 1785,
+        "repeat_customers": 29,
+        "repeat_rate_pct": 1.62
+      },
+      {
+        "review_score": 3,
+        "customers": 4878,
+        "repeat_customers": 95,
+        "repeat_rate_pct": 1.95
+      },
+      {
+        "review_score": 4,
+        "customers": 11166,
+        "repeat_customers": 204,
+        "repeat_rate_pct": 1.83
+      },
+      {
+        "review_score": 5,
+        "customers": 32199,
+        "repeat_customers": 682,
+        "repeat_rate_pct": 2.12
+      }
+    ],
+    "repeat_by_state": [
+      {
+        "customer_state": "MT",
+        "customers": 547,
+        "repeat_customers": 16,
+        "repeat_rate_pct": 2.93
+      },
+      {
+        "customer_state": "ES",
+        "customers": 1199,
+        "repeat_customers": 29,
+        "repeat_rate_pct": 2.42
+      },
+      {
+        "customer_state": "SP",
+        "customers": 22235,
+        "repeat_customers": 496,
+        "repeat_rate_pct": 2.23
+      },
+      {
+        "customer_state": "RJ",
+        "customers": 7559,
+        "repeat_customers": 157,
+        "repeat_rate_pct": 2.08
+      },
+      {
+        "customer_state": "GO",
+        "customers": 1188,
+        "repeat_customers": 23,
+        "repeat_rate_pct": 1.94
+      },
+      {
+        "customer_state": "MG",
+        "customers": 6762,
+        "repeat_customers": 126,
+        "repeat_rate_pct": 1.86
+      },
+      {
+        "customer_state": "RS",
+        "customers": 3265,
+        "repeat_customers": 60,
+        "repeat_rate_pct": 1.84
+      },
+      {
+        "customer_state": "DF",
+        "customers": 1166,
+        "repeat_customers": 19,
+        "repeat_rate_pct": 1.63
+      },
+      {
+        "customer_state": "PR",
+        "customers": 2857,
+        "repeat_customers": 46,
+        "repeat_rate_pct": 1.61
+      },
+      {
+        "customer_state": "BA",
+        "customers": 1928,
+        "repeat_customers": 31,
+        "repeat_rate_pct": 1.61
+      },
+      {
+        "customer_state": "PE",
+        "customers": 940,
+        "repeat_customers": 14,
+        "repeat_rate_pct": 1.49
+      },
+      {
+        "customer_state": "SC",
+        "customers": 2189,
+        "repeat_customers": 32,
+        "repeat_rate_pct": 1.46
+      },
+      {
+        "customer_state": "PA",
+        "customers": 611,
+        "repeat_customers": 7,
+        "repeat_rate_pct": 1.15
+      },
+      {
+        "customer_state": "CE",
+        "customers": 795,
+        "repeat_customers": 9,
+        "repeat_rate_pct": 1.13
+      }
+    ]
+  }
+}

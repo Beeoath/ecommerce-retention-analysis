@@ -1,43 +1,16 @@
-import { useEffect, useState } from 'react';
-import { Loader2 } from 'lucide-react';
+import { useState } from 'react';
 import {
   NAV_ITEMS,
   RetentionDashboard,
   type NavSection,
 } from './components/RetentionDashboard.tsx';
+import rawDashboard from './data/dashboard.json';
 import type { DashboardPayload } from './types.ts';
 
-export default function App() {
-  const [payload, setPayload] = useState<DashboardPayload | null>(null);
-  const [loading, setLoading] = useState(true);
-  const [fetchError, setFetchError] = useState<string | null>(null);
-  const [activeNav, setActiveNav] = useState<NavSection>('dashboard');
+const payload = rawDashboard as DashboardPayload;
 
-  useEffect(() => {
-    let active = true;
-    const loadDashboard = async () => {
-      setLoading(true);
-      setFetchError(null);
-      try {
-        const response = await fetch('/api/dashboard');
-        const json = (await response.json()) as DashboardPayload & { error?: string };
-        if (!response.ok) {
-          throw new Error(json.error ?? 'Gagal memuat data Olist.');
-        }
-        if (active) setPayload(json);
-      } catch (err) {
-        if (active) {
-          setFetchError(err instanceof Error ? err.message : 'Gagal memuat data Olist.');
-        }
-      } finally {
-        if (active) setLoading(false);
-      }
-    };
-    void loadDashboard();
-    return () => {
-      active = false;
-    };
-  }, []);
+export default function App() {
+  const [activeNav, setActiveNav] = useState<NavSection>('dashboard');
 
   return (
     <div className="obsidian-canvas min-h-screen w-full text-[#F5F0F4]">
@@ -78,23 +51,7 @@ export default function App() {
 
         {/* Konten utama memenuhi lebar sisa layar dengan padding 16-24px */}
         <main className="min-w-0 flex-1 space-y-5 px-4 py-4 sm:px-6 sm:py-6">
-          {loading && (
-            <div className="panel-obsidian flex items-center gap-3 px-6 py-8 text-sm text-[#9C929E]">
-              <Loader2 className="h-5 w-5 animate-spin text-[#B784A7]" />
-              <span>Mengolah data Olist...</span>
-            </div>
-          )}
-
-          {!loading && fetchError && (
-            <div
-              role="alert"
-              className="rounded-[18px] border border-[#B784A7]/50 bg-[#B784A7]/10 px-5 py-3.5 text-sm text-[#F5F0F4]"
-            >
-              {fetchError}
-            </div>
-          )}
-
-          {!loading && payload && !payload.ready && (
+          {!payload.ready && (
             <div
               role="alert"
               className="rounded-[18px] border border-[#B784A7]/50 bg-[#B784A7]/10 px-5 py-3.5 text-sm text-[#F5F0F4]"
@@ -103,7 +60,7 @@ export default function App() {
             </div>
           )}
 
-          {!loading && payload && payload.ready && payload.data && (
+          {payload.ready && payload.data && (
             <RetentionDashboard
               data={payload.data}
               activeNav={activeNav}
