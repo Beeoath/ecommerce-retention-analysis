@@ -153,6 +153,16 @@ export function RetentionDashboard({ data, activeNav }: RetentionDashboardProps)
     (best, row) => (row.repeat_rate_pct > best.repeat_rate_pct ? row : best),
     reviewSorted[0]
   );
+  const highRatings = reviewSorted.filter((r) => r.review_score >= 4);
+  const highRatingCustomers = highRatings.reduce((sum, r) => sum + r.customers, 0);
+  const highRatingRepeats = highRatings.reduce((sum, r) => sum + r.repeat_customers, 0);
+  const highRatingRate =
+    highRatingCustomers > 0 ? (100 * highRatingRepeats) / highRatingCustomers : 0;
+  const highRatingShare =
+    summary.customers > 0 ? (100 * highRatingCustomers) / summary.customers : 0;
+  const notRepeatPct = Math.max(0, 100 - overallRate);
+  const deliveryDiffPp =
+    onTime && late ? Math.abs(onTime.repeat_rate_pct - late.repeat_rate_pct) : 0;
 
   // Cohort >= 2017-01
   const cohortRows2017 = cohortPivot.rows.filter((r) => r.cohort >= '2017-01');
@@ -203,6 +213,76 @@ export function RetentionDashboard({ data, activeNav }: RetentionDashboardProps)
       {/* DASHBOARD VIEW */}
       {activeNav === 'dashboard' && (
         <div className="space-y-5">
+          {/* Ringkasan untuk bisnis */}
+          <section className="panel-obsidian p-5 sm:p-6">
+            <div className="mb-4 flex items-center justify-between gap-2">
+              <h2 className="text-base font-semibold text-[#F5F0F4]">
+                Ringkasan untuk bisnis
+              </h2>
+              <span className="rounded-full border border-[#3A323C] px-3 py-0.5 text-[11px] font-medium text-[#9C929E]">
+                3 temuan utama
+              </span>
+            </div>
+
+            <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
+              <article className="flex flex-col gap-2.5 rounded-[14px] border border-[#3A323C]/80 bg-[#120E14] p-4">
+                <p className="text-xs font-semibold uppercase tracking-wide text-[#B784A7]">
+                  1. Pembelian ulang rendah
+                </p>
+                <p className="text-sm leading-relaxed text-[#9C929E]">
+                  <strong className="font-semibold text-[#F5F0F4]">Temuan:</strong>{' '}
+                  Repeat rate 180 hari hanya {fmtPct(overallRate)} ({fmtInt(summary.repeat_customers)} dari {fmtInt(summary.customers)} pelanggan).
+                </p>
+                <p className="text-sm leading-relaxed text-[#9C929E]">
+                  <strong className="font-semibold text-[#F5F0F4]">Artinya bagi bisnis:</strong>{' '}
+                  Sekitar {fmtPct(notRepeatPct)} pelanggan tidak kembali, sehingga pertumbuhan masih sangat bergantung pada mencari pelanggan baru.
+                </p>
+                <p className="text-sm leading-relaxed text-[#F5F0F4]">
+                  <strong className="font-semibold text-[#B784A7]">Tindakan:</strong>{' '}
+                  Dorong pembelian kedua dalam beberapa bulan pertama setelah transaksi awal.
+                </p>
+              </article>
+
+              <article className="flex flex-col gap-2.5 rounded-[14px] border border-[#3A323C]/80 bg-[#120E14] p-4">
+                <p className="text-xs font-semibold uppercase tracking-wide text-[#B784A7]">
+                  2. Ketepatan kirim belum cukup
+                </p>
+                <p className="text-sm leading-relaxed text-[#9C929E]">
+                  <strong className="font-semibold text-[#F5F0F4]">Temuan:</strong>{' '}
+                  {onTime && late && deliveryTest
+                    ? `Tepat waktu ${fmtPct(onTime.repeat_rate_pct)} (n=${fmtInt(onTime.customers)}) vs telat ${fmtPct(late.repeat_rate_pct)} (n=${fmtInt(late.customers)}), selisih ${deliveryDiffPp.toFixed(2).replace('.', ',')} pp (p=${deliveryTest.pValue.toFixed(2).replace('.', ',')}).`
+                    : 'Selisih pengiriman tepat waktu dan telat kecil serta belum signifikan.'}
+                </p>
+                <p className="text-sm leading-relaxed text-[#9C929E]">
+                  <strong className="font-semibold text-[#F5F0F4]">Artinya bagi bisnis:</strong>{' '}
+                  Perbedaannya kecil dan belum signifikan. Memperbaiki pengiriman saja kemungkinan tidak cukup menaikkan pembelian ulang.
+                </p>
+                <p className="text-sm leading-relaxed text-[#F5F0F4]">
+                  <strong className="font-semibold text-[#B784A7]">Tindakan:</strong>{' '}
+                  Tetap pantau pengiriman, tetapi jangan jadikan satu-satunya strategi retention.
+                </p>
+              </article>
+
+              <article className="flex flex-col gap-2.5 rounded-[14px] border border-[#3A323C]/80 bg-[#120E14] p-4">
+                <p className="text-xs font-semibold uppercase tracking-wide text-[#B784A7]">
+                  3. Puas belum berarti kembali
+                </p>
+                <p className="text-sm leading-relaxed text-[#9C929E]">
+                  <strong className="font-semibold text-[#F5F0F4]">Temuan:</strong>{' '}
+                  Pembeli rating 4–5 ({fmtInt(highRatingCustomers)} orang, {fmtPct(highRatingShare, 1)} sampel) punya repeat rate gabungan hanya {fmtPct(highRatingRate)} ({fmtInt(highRatingRepeats)} beli lagi).
+                </p>
+                <p className="text-sm leading-relaxed text-[#9C929E]">
+                  <strong className="font-semibold text-[#F5F0F4]">Artinya bagi bisnis:</strong>{' '}
+                  Pelanggan yang puas tetap jarang kembali berbelanja tanpa pemicu baru.
+                </p>
+                <p className="text-sm leading-relaxed text-[#F5F0F4]">
+                  <strong className="font-semibold text-[#B784A7]">Tindakan:</strong>{' '}
+                  Hubungi lagi pembeli rating 4–5 dengan penawaran yang relevan.
+                </p>
+              </article>
+            </div>
+          </section>
+
           {/* Baris 1: 3 kolom */}
           <section className="grid grid-cols-1 gap-4 lg:grid-cols-12">
             {/* (a) Repeat rate + pelanggan + beli lagi */}
@@ -301,8 +381,11 @@ export function RetentionDashboard({ data, activeNav }: RetentionDashboardProps)
                 })}
               </div>
 
-              <p className="mt-3 text-[11px] leading-relaxed text-[#9C929E]">
-                Uji z dua proporsi membandingkan tepat waktu vs telat; belum signifikan pada α=0,05.
+              <p className="mt-3 text-xs leading-relaxed text-[#9C929E]">
+                <strong className="font-semibold text-[#F5F0F4]">Artinya:</strong>{' '}
+                {deliveryTest && deliveryTest.pValue >= 0.05
+                  ? `Selisih ${deliveryDiffPp.toFixed(2).replace('.', ',')} pp belum cukup kuat (p=${deliveryTest.pValue.toFixed(2).replace('.', ',')}), jadi memperbaiki pengiriman saja kemungkinan belum mendorong banyak pembelian ulang.`
+                  : 'Pengiriman tepat waktu terlihat lebih tinggi, tetapi tetap perlu diuji sebelum dianggap sebagai penyebab utama.'}
               </p>
             </div>
 
@@ -348,6 +431,11 @@ export function RetentionDashboard({ data, activeNav }: RetentionDashboardProps)
                   );
                 })}
               </div>
+
+              <p className="mt-3 text-xs leading-relaxed text-[#9C929E]">
+                <strong className="font-semibold text-[#F5F0F4]">Artinya:</strong>{' '}
+                Meski rating 4–5 adalah kelompok terbesar (n={fmtInt(highRatingCustomers)}), repeat rate-nya hanya {fmtPct(highRatingRate)} sehingga kepuasan saja belum cukup membuat pelanggan kembali.
+              </p>
             </div>
           </section>
 
@@ -460,6 +548,62 @@ export function RetentionDashboard({ data, activeNav }: RetentionDashboardProps)
                 </AreaChart>
               </ResponsiveContainer>
             </div>
+
+            <p className="mt-3 border-t border-[#3A323C]/60 pt-3 text-xs leading-relaxed text-[#9C929E]">
+              <strong className="font-semibold text-[#F5F0F4]">Artinya:</strong>{' '}
+              Penjualan terlihat tinggi pada periode ramai seperti {peakRow ? peakRow.month : lastMonth} ({peakRow ? fmtBRL(peakRow.revenue) : ''}), tetapi repeat rate hanya {fmtPct(overallRate)} sehingga bisnis masih sangat bergantung pada pembeli baru.
+            </p>
+          </section>
+
+          {/* Rencana uji: A/B test voucher order kedua */}
+          <section className="panel-obsidian p-5 sm:p-6">
+            <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h2 className="text-base font-semibold text-[#F5F0F4]">
+                  Rencana uji
+                </h2>
+                <p className="mt-0.5 text-xs text-[#9C929E]">
+                  A/B test voucher untuk mendorong order kedua.
+                </p>
+              </div>
+              <span className="rounded-full border border-[#B784A7]/60 bg-[#B784A7]/12 px-3 py-1 text-[11px] font-semibold text-[#B784A7]">
+                Usulan · Belum diuji
+              </span>
+            </div>
+
+            <div className="grid grid-cols-1 gap-3 md:grid-cols-4">
+              <div className="rounded-[14px] border border-[#3A323C]/80 bg-[#120E14] p-4">
+                <p className="text-xs font-medium text-[#9C929E]">Pembagian kelompok</p>
+                <p className="mt-1.5 text-sm leading-relaxed text-[#F5F0F4]">
+                  Pelanggan order pertama dibagi secara acak menjadi dua kelompok yang seimbang.
+                </p>
+              </div>
+
+              <div className="rounded-[14px] border border-[#3A323C]/80 bg-[#120E14] p-4">
+                <p className="text-xs font-medium text-[#9C929E]">Kelompok A (kontrol)</p>
+                <p className="mt-1.5 text-sm leading-relaxed text-[#F5F0F4]">
+                  Tidak diberi voucher setelah pembelian pertama.
+                </p>
+              </div>
+
+              <div className="rounded-[14px] border border-[#B784A7]/60 bg-[#B784A7]/10 p-4">
+                <p className="text-xs font-medium text-[#B784A7]">Kelompok B (uji)</p>
+                <p className="mt-1.5 text-sm leading-relaxed text-[#F5F0F4]">
+                  Diberi voucher untuk order kedua dengan batas waktu tertentu.
+                </p>
+              </div>
+
+              <div className="rounded-[14px] border border-[#3A323C]/80 bg-[#120E14] p-4">
+                <p className="text-xs font-medium text-[#9C929E]">Metrik yang dipantau</p>
+                <p className="mt-1.5 text-sm leading-relaxed text-[#F5F0F4]">
+                  Metrik utama: pembelian ulang. Pantau juga biaya voucher dan margin agar promo tetap sehat.
+                </p>
+              </div>
+            </div>
+
+            <p className="mt-3 text-xs leading-relaxed text-[#9C929E]">
+              Catatan: rancangan ini adalah <strong className="font-semibold text-[#F5F0F4]">usulan eksperimen dan belum diuji</strong>. Tidak ada klaim sebab-akibat atau perkiraan kenaikan revenue sebelum uji selesai dijalankan.
+            </p>
           </section>
         </div>
       )}
@@ -537,6 +681,11 @@ export function RetentionDashboard({ data, activeNav }: RetentionDashboardProps)
               </tbody>
             </table>
           </div>
+
+          <p className="mt-4 border-t border-[#3A323C]/60 pt-3 text-xs leading-relaxed text-[#9C929E]">
+            <strong className="font-semibold text-[#F5F0F4]">Artinya:</strong>{' '}
+            Di semua kelompok sejak 2017-01, kurang dari {cohortMax < 1 ? '1%' : fmtPct(cohortMax)} pelanggan kembali pada bulan 1–6, jadi peluang pembelian ulang menurun cepat bila tidak segera ditindaklanjuti.
+          </p>
         </section>
       )}
 
@@ -629,6 +778,13 @@ export function RetentionDashboard({ data, activeNav }: RetentionDashboardProps)
               </BarChart>
             </ResponsiveContainer>
           </div>
+
+          <p className="mt-4 border-t border-[#3A323C]/60 pt-3 text-xs leading-relaxed text-[#9C929E]">
+            <strong className="font-semibold text-[#F5F0F4]">Artinya:</strong>{' '}
+            {topState && largestState
+              ? `Uji promo lebih tepat dimulai di ${largestState.customer_state} karena jumlah pelanggannya paling besar (n=${fmtInt(largestState.customers)}), bukan hanya mengejar ${topState.customer_state} (n=${fmtInt(topState.customers)}).`
+              : 'Prioritaskan uji retensi di wilayah dengan jumlah pelanggan paling besar agar hasil uji lebih stabil.'}
+          </p>
         </section>
       )}
 
